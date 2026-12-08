@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Presets</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#8B5CF6;--bg:#0b0d10;--card:#17181c;--border:#26262c;--fg:#fff;--dim:#b1b6c0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:800px;overflow:hidden;font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--fg);background:radial-gradient(1000px 500px at 30% -10%,rgba(139,92,246,.25),transparent 60%),radial-gradient(900px 500px at 90% 10%,rgba(78,161,255,.15),transparent 60%),var(--bg);display:flex;flex-direction:column;align-items:center;padding:70px 60px}
+h1{font-size:56px;font-weight:800;letter-spacing:-.02em;text-align:center;margin-bottom:12px}
+h1 .accent{background:linear-gradient(135deg,#a78bfa,#60a5fa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:20px;color:var(--dim);text-align:center;margin-bottom:46px;max-width:720px;line-height:1.5}
+.chips{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:60px}
+.chip{padding:16px 26px;border-radius:999px;font-size:20px;font-weight:700;border:1.5px solid #2c2e36;color:var(--fg);background:#1b1d22;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.chip.on{background:linear-gradient(135deg,#8B5CF6,#4ea1ff);border-color:transparent;box-shadow:0 10px 30px rgba(139,92,246,.45);transform:scale(1.05)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:900px;width:100%}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.card .head{font-size:14px;font-weight:700;color:var(--purple);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.card .in{color:#7d848f;font-size:13px;margin-bottom:12px;font-style:italic}
+.card .out{color:var(--fg);font-size:15px;line-height:1.5}
+.card .out b{color:var(--purple)}
+</style></head>
+<body>
+<h1>Six presets. <span class="accent">Zero prompt engineering.</span></h1>
+<p class="sub">One click picks the intent. The extension writes the perfect prompt for you.</p>
+<div class="chips">
+  <div class="chip on">💬 Reply</div>
+  <div class="chip">📝 Summarize</div>
+  <div class="chip">🌍 Translate</div>
+  <div class="chip">✂️ Shorter</div>
+  <div class="chip">💡 Explain</div>
+  <div class="chip">✉️ Email</div>
+</div>
+<div class="cards">
+  <div class="card">
+    <div class="head">💬 Reply preset</div>
+    <div class="in">"Hey, can you join the standup tomorrow at 10?"</div>
+    <div class="out">Sure — I'll be there. Should I prep anything in advance?</div>
+  </div>
+  <div class="card">
+    <div class="head">📝 Summarize preset</div>
+    <div class="in">Long article pasted in...</div>
+    <div class="out">• <b>3 key points</b> in short bullets<br>• Keep only what matters<br>• No fluff</div>
+  </div>
+</div>
+</body></html>
