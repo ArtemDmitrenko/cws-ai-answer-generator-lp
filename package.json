@@ -6,7 +6,7 @@
   "scripts": {
     "start": "live-server --port=3000 --no-browser",
     "dev": "live-server --port=3000",
-    "build": "mkdir -p dist && cp -r *.html *.css images favicons dist/ && cp CNAME dist/ 2>/dev/null || true",
+    "build": "mkdir -p dist && cp -r *.html *.css images favicons promo dist/ && cp CNAME dist/ 2>/dev/null || true",
     "deploy": "npm run build && gh-pages -d dist",
     "preview": "cd dist && live-server --port=3001"
   },
