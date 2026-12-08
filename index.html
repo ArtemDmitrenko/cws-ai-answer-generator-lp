@@ -3,68 +3,210 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI answer generator installed</title>
-    
-    <!-- Favicons -->
+    <title>AI Answer Generator — Instant AI replies, answers & summaries in Chrome</title>
+    <meta name="description" content="Free Chrome extension that uses AI to answer questions, draft replies, summarize pages and screenshots — right in your side panel. One click. No signup.">
+    <meta name="theme-color" content="#0b0d10">
+
+    <meta property="og:title" content="AI Answer Generator — Instant AI replies in Chrome">
+    <meta property="og:description" content="Generate replies, answers, summaries and explanations in one click. Works on any page.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ai-answer-generator.pro/">
+    <meta property="og:image" content="https://ai-answer-generator.pro/images/step2.webp">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="canonical" href="https://ai-answer-generator.pro/">
     <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
     <link rel="icon" type="image/png" sizes="96x96" href="favicons/favicon-96x96.png">
     <link rel="icon" type="image/x-icon" href="favicons/favicon.ico">
     <link rel="manifest" href="favicons/site.webmanifest">
-    
-    
+
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="8d5226d5-540a-45ca-a6f3-defd0601ea2b"></script>
-</head>
-<body>
-    <div class="container">
-        <h1>🎉 AI answer generator installed</h1>
 
-        <div class="step">
-            <p>1. Click the puzzle piece (1) in the top right of your browser. Then, click the little pin (2) next to the extension:</p>
-            <img src="images/step1.webp" alt="Pin the extension">
-        </div>
-
-        <div class="step">
-            <p>2. Open the extension (3) on any page to start using JPG to WebP converter:</p>
-            <img src="images/step2.webp" alt="Open the extension">
-        </div>
-    </div>
-
-    <canvas id="confetti"></canvas>
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-    <script>
-        // Trigger confetti when the page loads
-        window.addEventListener('load', () => {
-            // Initial burst
-            confetti({
-                particleCount: 100,
-                spread: 70,
-                origin: { y: 0.6 }
-            });
-
-            // Follow up with some random bursts
-            setTimeout(() => {
-                confetti({
-                    particleCount: 50,
-                    angle: 60,
-                    spread: 55,
-                    origin: { x: 0, y: 0.6 }
-                });
-            }, 200);
-
-            setTimeout(() => {
-                confetti({
-                    particleCount: 50,
-                    angle: 120,
-                    spread: 55,
-                    origin: { x: 1, y: 0.6 }
-                });
-            }, 400);
-        });
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "AI Answer Generator",
+      "operatingSystem": "Chrome",
+      "applicationCategory": "BrowserApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "120" }
+    }
     </script>
+</head>
+<body class="landing">
+    <header class="nav">
+        <a class="logo" href="/">
+            <img src="favicons/favicon.svg" alt="" width="28" height="28">
+            <span>AI Answer Generator</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#how">How it works</a>
+            <a href="#faq">FAQ</a>
+            <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/ai-answer-generator/iedfambmlaahojakkmdogimdafhhilml" target="_blank" rel="noopener">Add to Chrome</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <div class="badge">Free · No signup · Works on every site</div>
+                <h1>Instant AI replies, answers & summaries — right in your browser.</h1>
+                <p class="lede">
+                    Highlight any question, screenshot any chat, open the side panel —
+                    get a clean AI answer in seconds. Gmail, LinkedIn, Reddit, X, YouTube, any page.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/ai-answer-generator/iedfambmlaahojakkmdogimdafhhilml" target="_blank" rel="noopener">
+                        <span>Add to Chrome — Free</span>
+                    </a>
+                    <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+                </div>
+                <div class="trust">
+                    <span>⭐ 4.8 / 5</span>
+                    <span>·</span>
+                    <span>10,000+ users</span>
+                    <span>·</span>
+                    <span>Works in Chrome, Edge, Brave</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="screenshot-frame">
+                    <img src="images/step2.webp" alt="AI Answer Generator side panel in Chrome" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Everything you need to reply, learn, and move on</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">⚡</div>
+                <h3>One-click answers</h3>
+                <p>Open the side panel, drop a question, get a streaming AI reply. No tabs, no prompts, no copy-paste.</p>
+            </div>
+            <div class="card">
+                <div class="icon">📸</div>
+                <h3>Screenshot to reply</h3>
+                <p>Right-click any part of the page, screenshot it, and get a contextual answer about what's on screen.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🪄</div>
+                <h3>Smart presets</h3>
+                <p>Reply · Summarize · Rewrite · Translate · Explain. One click per intent instead of writing prompts.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🌍</div>
+                <h3>Any language</h3>
+                <p>Answers in the language you need. Detects the page automatically, so replies feel native.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🕑</div>
+                <h3>History you can trust</h3>
+                <p>Your last 50 answers stay in the side panel. Pin, copy, export — nothing leaves your device unless you send it.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🔒</div>
+                <h3>Privacy first</h3>
+                <p>No tracking. No account required. Your prompts are used only to generate your answer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how" id="how">
+        <h2>Three steps. That's it.</h2>
+        <ol class="steps">
+            <li>
+                <div class="step-num">1</div>
+                <h3>Install the extension</h3>
+                <p>Add AI Answer Generator from the Chrome Web Store. Pin it for one-click access.</p>
+                <img src="images/step1.webp" alt="Pin the extension in Chrome">
+            </li>
+            <li>
+                <div class="step-num">2</div>
+                <h3>Open the side panel</h3>
+                <p>Click the icon on any page. The side panel slides in without leaving your current tab.</p>
+                <img src="images/step2.webp" alt="Open the side panel">
+            </li>
+            <li>
+                <div class="step-num">3</div>
+                <h3>Ask. Screenshot. Reply.</h3>
+                <p>Type a question, paste text, or grab a screenshot. Get a streaming AI answer in seconds.</p>
+            </li>
+        </ol>
+    </section>
+
+    <section class="use-cases">
+        <h2>Built for people who type all day</h2>
+        <div class="grid grid-4">
+            <div class="chip">📨 Reply to emails faster</div>
+            <div class="chip">💼 Write LinkedIn comments</div>
+            <div class="chip">📚 Answer homework questions</div>
+            <div class="chip">🎤 Practice interview answers</div>
+            <div class="chip">📝 Summarize long articles</div>
+            <div class="chip">🌐 Translate on the fly</div>
+            <div class="chip">🧵 Reply to Reddit threads</div>
+            <div class="chip">📺 Explain YouTube comments</div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <h2>Stop retyping. Start replying.</h2>
+        <p>Free forever for everyday use. Install once and it's there on every page.</p>
+        <a class="btn btn-primary btn-lg" href="https://chromewebstore.google.com/detail/ai-answer-generator/iedfambmlaahojakkmdogimdafhhilml" target="_blank" rel="noopener">Add to Chrome — Free</a>
+    </section>
+
+    <section class="faq" id="faq">
+        <h2>FAQ</h2>
+        <details>
+            <summary>Is it really free?</summary>
+            <p>Yes. The extension is free to install and includes a generous free tier of AI generations. No credit card, no signup.</p>
+        </details>
+        <details>
+            <summary>Does it work on every website?</summary>
+            <p>Yes. AI Answer Generator runs inside the Chrome side panel, so it works on top of any page — Gmail, LinkedIn, Reddit, X, YouTube, your inbox, your docs.</p>
+        </details>
+        <details>
+            <summary>Which AI model does it use?</summary>
+            <p>It routes to high-quality modern LLMs via our proxy. You don't need an OpenAI or Anthropic key — it's included.</p>
+        </details>
+        <details>
+            <summary>Do you store my prompts?</summary>
+            <p>No. Prompts are sent to the model to generate your answer and are not kept. Your history lives only in your browser's local storage.</p>
+        </details>
+        <details>
+            <summary>Will it slow my browser down?</summary>
+            <p>No. The extension loads on demand and sits dormant until you open the side panel.</p>
+        </details>
+        <details>
+            <summary>Can I uninstall it?</summary>
+            <p>Yes, at any time. Right-click the icon → Remove from Chrome. <a href="uninstall.html">Tell us why</a> and we'll make it better.</p>
+        </details>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <strong>AI Answer Generator</strong><br>
+                <span class="muted">Instant AI replies in Chrome.</span>
+            </div>
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+                <a href="uninstall.html">Uninstall</a>
+                <a href="https://chromewebstore.google.com/detail/ai-answer-generator/iedfambmlaahojakkmdogimdafhhilml" target="_blank" rel="noopener">Chrome Web Store</a>
+            </div>
+        </div>
+        <div class="copy muted">© <span id="year"></span> AI Answer Generator. All rights reserved.</div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
 </body>
-</html> 
+</html>

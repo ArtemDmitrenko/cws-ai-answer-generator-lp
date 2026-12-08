@@ -1,7 +1,7 @@
 {
-  "name": "jpg-to-webp-landing",
+  "name": "ai-answer-generator-landing",
   "version": "1.0.0",
-  "description": "Landing page for JPG to WebP Chrome extension",
+  "description": "Landing page for AI Answer Generator Chrome extension",
   "main": "index.html",
   "scripts": {
     "start": "live-server --port=3000 --no-browser",
